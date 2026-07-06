@@ -1,0 +1,35 @@
+# Handy — default configuration (reference copy).
+# The live config is created at ~/.config/handy/config.toml on first run;
+# this file documents the defaults. See DESIGN.md for what each knob does.
+
+[activation]
+mode = "toggle"            # "toggle" | "gesture"
+hotkey = "Ctrl+Alt+Space"
+wake_pose = "open_palm"
+
+[camera]
+index = 0
+width = 640
+height = 480
+fps = 30
+
+[cursor]
+sensitivity = 1.6
+smoothing = 0.5            # One-Euro beta
+precision_scale = 0.35
+clutch_required = true
+
+[gestures]
+pinch_enter = 0.35         # normalized pinch distance thresholds
+pinch_exit = 0.5
+dwell_frames = 3
+
+[voice]
+enabled = true
+model = "base.en"
+default_mode = "command"   # "command" | "dictation"
+push_to_talk = true
+
+[[voice.commands]]
+phrase = "undo"
+keys = "Ctrl+Z"
